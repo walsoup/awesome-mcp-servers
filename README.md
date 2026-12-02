@@ -21,9 +21,10 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 * [Tutorials](#tutorials)
 * [Community](#community)
 * [Legend](#legend)
-* [Server Implementations](#server-implementations) 
+* [Server Implementations](#server-implementations)
 * [Frameworks](#frameworks)
-* [Tips & Tricks](#tips-and-tricks)
+* [Tips and Tricks](#tips-and-tricks)
+* [Star History](#star-history)
 
 ## What is MCP?
 
@@ -81,7 +82,9 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 > We now have a [web-based directory](https://glama.ai/mcp/servers) that is synced with the repository.
 
 * 🔗 - [Aggregators](#aggregators)
+* 🚀 - [Aerospace & Astrodynamics](#aerospace-and-astrodynamics)
 * 🤝 - [Agreements & Coordination](#agreements--coordination)
+* ♿ - [Accessibility](#accessibility)
 * 🎨 - [Art & Culture](#art-and-culture)
 * 📐 - [Architecture & Design](#architecture-and-design)
 * 📂 - [Browser Automation](#browser-automation)
@@ -107,6 +110,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
 * 🎮 - [Gaming](#gaming)
+* 🏥 - [Health & Wellness](#health-and-wellness)
 * 🏠 - [Home Automation](#home-automation)
 * 🪪 - [Identity](#identity)
 * 🏭 - [Industrial & IoT](#industrial--iot)
@@ -121,6 +125,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 📋 - [Product Management](#product-management)
 * 🏠 - [Real Estate](#real-estate)
 * 🔬 - [Research](#research)
+* 🔎 - [end to end RAG platforms](#RAG)
 * 🔎 - [Search & Data Extraction](#search)
 * 🔒 - [Security](#security)
 * 🌐 - [Social Media](#social-media)
@@ -784,6 +789,7 @@ Code execution servers. Allow LLMs to execute code in a secure environment, e.g.
 - [telleroutlook/agentkit-js/mcp-server](https://github.com/telleroutlook/agentkit-js/tree/main/packages/mcp-server) [![telleroutlook/agentkit-js MCP server](https://glama.ai/mcp/servers/telleroutlook/agentkit-js/badges/score.svg)](https://glama.ai/mcp/servers/telleroutlook/agentkit-js) 📇 ☁️ 🏠 🐧 🍎 🪟 - Code-mode MCP server: collapses user-defined tools into code execution plus docs search, sandboxed in node:vm, WASM or remote microVMs.
 - [The-40-Thieves/codecalc](https://github.com/The-40-Thieves/codecalc) [![The-40-Thieves/codecalc MCP server](https://glama.ai/mcp/servers/The-40-Thieves/codecalc/badges/score.svg)](https://glama.ai/mcp/servers/The-40-Thieves/codecalc) 🐍 🏠 🍎 🪟 🐧 - Code and logic calculator with an offline core: run code, exact symbolic math, SMT/logic and complexity analysis, with optional gVisor/AppContainer sandboxing.
 - [yepcode/mcp-server-js](https://github.com/yepcode/mcp-server-js) 🎖️ 📇 ☁️ - Run LLM-generated code in a YepCode sandbox and create custom MCP tools in JavaScript or Python with npm and PyPI packages.
+
 ### 🤖 <a name="coding-agents"></a>Coding Agents
 
 - [ly8427/mcp-review-board](https://github.com/ly8427/mcp-review-board) [![ly8427/mcp-review-board MCP server](https://glama.ai/mcp/servers/ly8427/mcp-review-board/badges/score.svg)](https://glama.ai/mcp/servers/ly8427/mcp-review-board) 🐍 🏠 🍎 🪟 🐧 - Localhost review board where different coding agents (Claude Code, Codex, OpenCode, Trae, ZCode) review each other's work: objections must state flip conditions, revisions clear all verdicts, resolution requires the whole active quorum, and every vote is append-only audited. Ships its own audited self-review history as evidence. Install: `pipx install mcp-review-board`.
@@ -1293,6 +1299,7 @@ Secure database access with schema inspection capabilities. Enables querying and
 - [croc100/Litescope](https://github.com/croc100/Litescope) [![Litescope MCP server](https://glama.ai/mcp/servers/croc100/Litescope/badges/score.svg)](https://glama.ai/mcp/servers/croc100/Litescope) 🏎️ 🏠 ☁️ - Operations toolchain for SQLite, Cloudflare D1 and Turso: inspect, diff, migrate, monitor, back up and repair databases. Read-only by default.
 
 - [gulmezeren2-byte/erp-report-engine](https://github.com/gulmezeren2-byte/erp-report-engine) [![gulmezeren2-byte/erp-report-engine MCP server](https://glama.ai/mcp/servers/gulmezeren2-byte/erp-report-engine/badges/score.svg)](https://glama.ai/mcp/servers/gulmezeren2-byte/erp-report-engine) 🐍 🏠 - Read-only access to ERP SQL databases (Logo Tiger, Netsis, Mikro) through canonical entities like orders, with a guard that blocks side-effecting statements.
+
 ### 📊 <a name="data-platforms"></a>Data Platforms
 
 Data Platforms for data integration, transformation and pipeline orchestration.
@@ -1891,6 +1898,7 @@ Tools and integrations that enhance the development workflow and environment man
 - [WilliamSmithEdward/xlide_mcp](https://github.com/WilliamSmithEdward/xlide_mcp) [![WilliamSmithEdward/xlide_mcp MCP server](https://glama.ai/mcp/servers/WilliamSmithEdward/xlide_mcp/badges/score.svg)](https://glama.ai/mcp/servers/WilliamSmithEdward/xlide_mcp) 🐍 🏠 🍎 🪟 🐧 - Read, write, analyze and test VBA in Excel, Word, PowerPoint and Access files, with static analysis; the file layer works without Office installed.
 - [motock/fagan](https://github.com/motock/fagan) [![motock/fagan MCP server](https://glama.ai/mcp/servers/motock/fagan/badges/score.svg)](https://glama.ai/mcp/servers/motock/fagan) 🐍 🏠 - Autonomous coding pipeline: a frontier model plans and reviews, a local model implements under TDD, and a merge gate re-runs the suite on the rebased branch.
 - [ni-c/opengist-mcp](https://github.com/ni-c/opengist-mcp) [![ni-c/opengist-mcp MCP server](https://glama.ai/mcp/servers/ni-c/opengist-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ni-c/opengist-mcp) 📇 🏠 🍎 🪟 🐧 - Read, search, create, update and delete gists on your own [Opengist](https://github.com/thomiceli/opengist) instance — the self-hosted pastebin powered by Git. File contents and revisions, commit history, forks and likes. Bounded results, untrusted-content markers, and a server-issued confirmation token on everything that deletes or publishes. `npx -y opengist-mcp`
+
 ### 🔒 <a name="delivery"></a>Delivery
 
 - [A1-x-Tech/mcp-yandex-dostavka](https://github.com/A1-x-Tech/mcp-yandex-dostavka) [![A1-x-Tech/mcp-yandex-dostavka MCP server](https://glama.ai/mcp/servers/A1-x-Tech/mcp-yandex-dostavka/badges/score.svg)](https://glama.ai/mcp/servers/A1-x-Tech/mcp-yandex-dostavka) 📇 ☁️ - Yandex Delivery B2B API: express-courier claims (price check, create, track, cancel) and pickup-point/NDD orders.
@@ -1912,7 +1920,7 @@ Tools and integrations that enhance the development workflow and environment man
 - [LS-SIEM-LLP/qa-probe](https://github.com/LS-SIEM-LLP/qa-probe) [![LS-SIEM-LLP/qa-probe MCP server](https://glama.ai/mcp/servers/LS-SIEM-LLP/qa-probe/badges/score.svg)](https://glama.ai/mcp/servers/LS-SIEM-LLP/qa-probe) 📇 🏠 🍎 🪟 🐧 - Probe live APIs and classify why each endpoint failed, with root cause, evidence and confidence. Supports FastAPI, Express, Next.js, tRPC and GraphQL.
 - [zyqzyq/Unfour](https://github.com/zyqzyq/Unfour) [![Unfour MCP server](https://glama.ai/mcp/servers/zyqzyq/Unfour/badges/score.svg)](https://glama.ai/mcp/servers/zyqzyq/Unfour) 🦀 🏠 🪟 🍎 - Local-first backend dev workspace: API debugging, SSH, database and diagnostics tools, with scoped safety policies and confirmation for risky actions.
 - [getproxykit/proxykit-mcp](https://github.com/getproxykit/proxykit-mcp) [![getproxykit/proxykit-mcp MCP server](https://glama.ai/mcp/servers/getproxykit/proxykit-mcp/badges/score.svg)](https://glama.ai/mcp/servers/getproxykit/proxykit-mcp) 🏎️ 🏠 🍎 🪟 🐧 - Drive the local ProxyKit MITM debugging proxy: inspect HTTP(S), gRPC and WebSocket traffic, create mocks and rewrites, replay requests and run chaos scenarios.
-  
+
 ### 🧮 <a name="data-science-tools"></a>Data Science Tools
 
 Integrations and tools designed to simplify data exploration, analysis and enhance data science workflows.
@@ -2617,6 +2625,7 @@ Provides direct access to local file systems with configurable permissions. Enab
 - [airblock2026/bit-monk-signal-mcp](https://github.com/airblock2026/bit-monk-signal-mcp) [![airblock2026/bit-monk-signal-mcp MCP server](https://glama.ai/mcp/servers/airblock2026/bit-monk-signal-mcp/badges/score.svg)](https://glama.ai/mcp/servers/airblock2026/bit-monk-signal-mcp) 📇 ☁️ - Bottom/top market-timing verdicts for 10 markets — crypto (197 coins, 32 indicators), US stocks, KOSPI/KOSDAQ, China A-shares, Hong Kong stocks, commodity futures, FX (48 pairs), inflation & Fed liquidity, Seoul & Dubai property. One fused −100..+100 score across daily/weekly/monthly timeframes. x402 pay-per-call (USDT on X Layer), no API key or signup.
 - [D-Asce/pandastocksdk](https://github.com/D-Asce/pandastocksdk) [![D-Asce/pandastocksdk MCP server](https://glama.ai/mcp/servers/D-Asce/pandastocksdk/badges/score.svg)](https://glama.ai/mcp/servers/D-Asce/pandastocksdk) 🐍 🏠 - A-share realtime market data via MCP: NATS-pushed quotes, Level2, DDX, capital flow, news. 22 tools, free public test account. Install: `pip install pandastock-mcp`
 - [SlothyAfk/finance-pulse-python](https://github.com/SlothyAfk/finance-pulse-python) [![SlothyAfk/finance-pulse-python MCP server](https://glama.ai/mcp/servers/SlothyAfk/finance-pulse-python/badges/score.svg)](https://glama.ai/mcp/servers/SlothyAfk/finance-pulse-python) 🐍 ☁️ - Financial news as sourced statements with sentiment and tickers, grouped into developments and company storylines. Search by ticker or sector, trending stories, sentiment time series and news-attention screeners.
+
 ### 🎮 <a name="gaming"></a>Gaming
 
 Integration with gaming related data, game engines, and services
@@ -3127,6 +3136,7 @@ Access to legal information, legislation, and legal databases. Enables AI models
 - [Vaquill-AI/canlii-mcp](https://github.com/Vaquill-AI/canlii-mcp) [![Vaquill-AI/canlii-mcp MCP server](https://glama.ai/mcp/servers/Vaquill-AI/canlii-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Vaquill-AI/canlii-mcp) 📇 ☁️ - Canadian case law and legislation metadata via CanLII.
 - [ilyautov/sbis-mcp-ru](https://github.com/ilyautov/sbis-mcp-ru) [![ilyautov/sbis-mcp-ru MCP server](https://glama.ai/mcp/servers/ilyautov/sbis-mcp-ru/badges/score.svg)](https://glama.ai/mcp/servers/ilyautov/sbis-mcp-ru) 🐍 🏠 🍎 🪟 🐧 - SBIS (Saby) API: documents and workflow stages, electronic signatures, certificates, employees and organizations, with a read/write/destructive safety gate.
 - [ilyautov/diadoc-mcp-ru](https://github.com/ilyautov/diadoc-mcp-ru) [![ilyautov/diadoc-mcp-ru MCP server](https://glama.ai/mcp/servers/ilyautov/diadoc-mcp-ru/badges/score.svg)](https://glama.ai/mcp/servers/ilyautov/diadoc-mcp-ru) 🐍 🏠 🍎 🪟 🐧 - Kontur Diadoc API: legally significant document exchange, signing, counterparties, machine-readable powers of attorney and docflow status, with a safety gate.
+
 ### 🗺️ <a name="location-services"></a>Location Services
 
 Location-based services and mapping tools. Enables AI models to work with geographic data, weather information, and location-based analytics.
@@ -3490,6 +3500,7 @@ Provides the ability to handle multimedia, such as audio and video editing, play
 - [xDarkzx/Reaper-MCP](https://github.com/xDarkzx/Reaper-MCP) [![xDarkzx/Reaper-MCP MCP server](https://glama.ai/mcp/servers/xDarkzx/Reaper-MCP/badges/score.svg)](https://glama.ai/mcp/servers/xDarkzx/Reaper-MCP) 🐍 🏠 🍎 🪟 🐧 - Music production in REAPER: transport, tracks, MIDI editing, mixing and FX, tempo maps, markers and regions, and ReaScript execution.
 - [apancyborg/appsgolem-mcp](https://github.com/apancyborg/appsgolem-mcp) [![apancyborg/appsgolem-mcp MCP server](https://glama.ai/mcp/servers/apancyborg/appsgolem-mcp/badges/score.svg)](https://glama.ai/mcp/servers/apancyborg/appsgolem-mcp) 🎖️ 📇 ☁️ 🏠 🍎 🪟 🐧 - Cut clips from YouTube videos via the AppsGolem API in a chosen format and quality, and get a direct download URL.
 - [industriesfatty-spec/fattly-mcp](https://github.com/industriesfatty-spec/fattly-mcp) [![industriesfatty-spec/fattly-mcp MCP server](https://glama.ai/mcp/servers/industriesfatty-spec/fattly-mcp/badges/score.svg)](https://glama.ai/mcp/servers/industriesfatty-spec/fattly-mcp) 📇 ☁️ - Generate AI images, video, voiceovers, avatars and UGC ads with many models via Fattly.
+
 ### 🖥️ <a name="os-automation"></a>OS Automation
 
 Servers for controlling the desktop operating system: screenshots, window management, mouse/keyboard input injection, and system-level automation.
@@ -3640,6 +3651,7 @@ Tools for conducting research, surveys, interviews, and data collection.
 - [poll-the-people/customgpt-mcp](https://github.com/Poll-The-People/customgpt-mcp) 🐍 🏠 ☁️ - Access the CustomGPT.ai RAG-as-a-service API.
 - [vectara/vectara-mcp](https://github.com/vectara/vectara-mcp) 🐍 🏠 ☁️ - Access Vectara's RAG-as-a-service platform.
 - [zaharajabeen13-create/ai-rete-rag-mcp](https://github.com/zaharajabeen13-create/ai-rete-rag-mcp) [![zaharajabeen13-create/ai-rete-rag-mcp MCP server](https://glama.ai/mcp/servers/zaharajabeen13-create/ai-rete-rag-mcp/badges/score.svg)](https://glama.ai/mcp/servers/zaharajabeen13-create/ai-rete-rag-mcp) 🐍 ☁️ - Rule-based decisions: a Rete engine returns verdicts explained via retrieval over your policy documents, with rules drafted from policy text and saved as YAML.
+
 ### 🔎 <a name="search"></a>Search & Data Extraction
 - [darksider4all/leadgen-mcp](https://github.com/darksider4all/leadgen-mcp) [![darksider4all/leadgen-mcp MCP server](https://glama.ai/mcp/servers/darksider4all/leadgen-mcp/badges/score.svg)](https://glama.ai/mcp/servers/darksider4all/leadgen-mcp) 🐍 ☁️ - Romanian company data: 4.2M ONRC firms, ANAF status and financial statements 2008–2025; lead lists by CAEN and county, list matching and due-diligence checks.
 - [A1-x-Tech/mcp-google-custom-search](https://github.com/A1-x-Tech/mcp-google-custom-search) [![A1-x-Tech/mcp-google-custom-search MCP server](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-custom-search/badges/score.svg)](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-custom-search) 📇 ☁️ - Google Custom Search JSON API: web and image search through a Programmable Search Engine.
@@ -4308,6 +4320,7 @@ Tools for accessing sports-related data, results, and statistics.
 - [willvelida/mcp-afl-server](https://github.com/willvelida/mcp-afl-server) ☁️ - Australian Football League teams, ladder standings, results, tips and power rankings via the Squiggle API.
 - [wmmg101/kilter-mcp](https://github.com/wmmg101/kilter-mcp) [![wmmg101/kilter-mcp MCP server](https://glama.ai/mcp/servers/wmmg101/kilter-mcp/badges/score.svg)](https://glama.ai/mcp/servers/wmmg101/kilter-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Unofficial, read-only access to your Kilter Board climbing logbook: sessions, sends, projects, grade pyramid, progression and wall-angle comparison.
 - [Zsadigzade/trainbud](https://github.com/Zsadigzade/trainbud) [![Zsadigzade/trainbud MCP server](https://glama.ai/mcp/servers/Zsadigzade/trainbud/badges/score.svg)](https://glama.ai/mcp/servers/Zsadigzade/trainbud) 📇 🏠 🍎 🪟 🐧 - Local analysis of Garmin Connect activities, sleep, recovery, body composition, stress and VO2 max against 28-day baselines, with memory for goals and races.
+
 ### 🎧 <a name="support-and-service-management"></a>Support & Service Management
 Tools for managing customer support, IT service management, and helpdesk operations.
 - [webmilmind1/deskcrew-mcp](https://github.com/webmilmind1/deskcrew-mcp) [![webmilmind1/deskcrew-mcp MCP server](https://glama.ai/mcp/servers/webmilmind1/deskcrew-mcp/badges/score.svg)](https://glama.ai/mcp/servers/webmilmind1/deskcrew-mcp) ☁️ - Support desk for AI agents: run tickets with per-action x402 USDC payments, or create and run a bounty board owned by the paying wallet.
@@ -4596,6 +4609,7 @@ Interact with Git repositories and version control platforms. Enables repository
 - [sekera-radim/briefgate-mcp](https://github.com/sekera-radim/briefgate-mcp) [![sekera-radim/briefgate-mcp MCP server](https://glama.ai/mcp/servers/sekera-radim/briefgate-mcp/badges/score.svg)](https://glama.ai/mcp/servers/sekera-radim/briefgate-mcp) 📇 ☁️ 🏠 - Client intake for AI agents: request files, texts and credentials from clients, follow up automatically and retrieve results when complete.
 - [ilyautov/hh-mcp-ru](https://github.com/ilyautov/hh-mcp-ru) [![ilyautov/hh-mcp-ru MCP server](https://glama.ai/mcp/servers/ilyautov/hh-mcp-ru/badges/score.svg)](https://glama.ai/mcp/servers/ilyautov/hh-mcp-ru) 🐍 🏠 🍎 🪟 🐧 - HeadHunter (hh.ru) API: vacancy search and publishing, applications, invitations, resumes and salary statistics, with a read/write/destructive safety gate.
 - [adityatiwari101104/contribos](https://github.com/adityatiwari101104/contribos) [![adityatiwari101104/contribos MCP server](https://glama.ai/mcp/servers/adityatiwari101104/contribos/badges/score.svg)](https://glama.ai/mcp/servers/adityatiwari101104/contribos) 🐍 🏠 🍎 🪟 🐧 - Zero-dependency open-source contribution companion: repo rules and AI policy radar, evidence-backed issue briefs, pre-submit checks, and review coaching.
+
 ### 🛠️ <a name="other-tools-and-integrations"></a>Other Tools and Integrations
 
 - [wangkuangkuang/jev-mcp-server](https://github.com/wangkuangkuang/jev-mcp-server) [![wangkuangkuang/jev-mcp-server MCP server](https://glama.ai/mcp/servers/wangkuangkuang/jev-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/wangkuangkuang/jev-mcp-server) 🐍 🏠 🍎 🪟 🐧 - Typed judgments from TypeSafe Jev: calibrated choice and score questions, A/B comparison, claim-vs-evidence verification and batch classification.
@@ -4789,6 +4803,7 @@ Interact with Git repositories and version control platforms. Enables repository
 - [KongFangXun/sofagent](https://github.com/KongFangXun/sofagent) [![KongFangXun/sofagent MCP server](https://glama.ai/mcp/servers/KongFangXun/sofagent/badges/score.svg)](https://glama.ai/mcp/servers/KongFangXun/sofagent) 📇 🏠 🍎 🪟 🐧 - Commit-time audits for AI coding agents: scan git diffs for secret leaks, out-of-scope edits and prompt injection, and keep a tamper-evident audit history.
 - [labaccessnow/netip-mcp](https://github.com/labaccessnow/netip-mcp) [![labaccessnow/netip-mcp MCP server](https://glama.ai/mcp/servers/labaccessnow/netip-mcp/badges/score.svg)](https://glama.ai/mcp/servers/labaccessnow/netip-mcp) 📇 🏠 🍎 🪟 🐧 - Network toolbox: IPv4/IPv6 subnet math, IP conversion, MAC vendor lookup, port directory, DNS, blocklist and TLS certificate checks, and public IP lookup.
 - [auroracapital/upres-cli](https://github.com/auroracapital/upres-cli) [![auroracapital/upres-cli MCP server](https://glama.ai/mcp/servers/auroracapital/upres-cli/badges/score.svg)](https://glama.ai/mcp/servers/auroracapital/upres-cli) 📇 ☁️ - Image and video upscaling via the UpRes API: submit jobs, poll status and download results.
+
 ## Frameworks
 
 > [!NOTE]
@@ -4814,6 +4829,7 @@ Interact with Git repositories and version control platforms. Enables repository
 - [fireostendere/mcp_diptrace](https://github.com/fireostendere/mcp_diptrace) [![fireostendere/mcp_diptrace MCP server](https://glama.ai/mcp/servers/fireostendere/mcp_diptrace/badges/score.svg)](https://glama.ai/mcp/servers/fireostendere/mcp_diptrace) 🐍 🏠 🪟 - Reading, review and guarded editing of DipTrace PCB and schematic projects via a Windows bridge, with cross-platform offline XML analysis.
 - [SynapseLayer/synapse-layer](https://github.com/SynapseLayer/synapse-layer) [![SynapseLayer/synapse-layer MCP server](https://glama.ai/mcp/servers/SynapseLayer/synapse-layer/badges/score.svg)](https://glama.ai/mcp/servers/SynapseLayer/synapse-layer) 📇 ☁️ - Persistent encrypted memory for AI agents with Trust Quotient scoring, cross-agent handover and an immutable audit trail.
 - [DROOdotFOO/raxol](https://github.com/DROOdotFOO/raxol/tree/master/packages/raxol_mcp) [![DROOdotFOO/raxol MCP server](https://glama.ai/mcp/servers/DROOdotFOO/raxol/badges/score.svg)](https://glama.ai/mcp/servers/DROOdotFOO/raxol) 🏠 🍎 🪟 🐧 - Elixir/OTP framework for MCP servers and clients that derives tools from a running UI component tree, letting agents drive terminal apps.
+
 ## Tips and Tricks
 
 ### Official prompt to inform LLMs how to use MCP
